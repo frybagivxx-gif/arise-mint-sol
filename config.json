@@ -1,9 +1,9 @@
 {
   "cluster": "mainnet-beta",
   "rpc": "https://solana-rpc.publicnode.com",
-  "programId": "SET_AFTER_DEPLOY",
-  "ariseMint": "SET_AFTER_COIN",
-  "pumpUrl": "",
+  "programId": "6f9XDRZ5JKL3HRCy4pvUNAufgX6ACwf7fdNEcLvV5oxU",
+  "ariseMint": "FjdeBSp8iy76664Am9n8wAKFMmNictYaL8MAsM5xWpGj",
+  "pumpUrl": "https://pump.fun/coin/FjdeBSp8iy76664Am9n8wAKFMmNictYaL8MAsM5xWpGj",
   "explorer": "https://explorer.solana.com/tx/",
   "priorityMicroLamports": 50000
 }
